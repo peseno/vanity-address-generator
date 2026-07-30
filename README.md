@@ -15,3 +15,4 @@ Each archive contains the CLI and platform kernels. Unpack it and run `vanity-ad
 - Base58, bech32 and Ethereum address helpers.
 
 ## Configuration
+
