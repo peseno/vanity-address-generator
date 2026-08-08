@@ -18,3 +18,4 @@ Each archive contains the CLI and platform kernels. Unpack it and run `vanity-ad
 
 Create a YAML file that selects the chain, match mode and output path; [config.example.yaml](config.example.yaml) shows a full example.
 
+```yaml
