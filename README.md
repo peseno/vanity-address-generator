@@ -21,3 +21,4 @@ Create a YAML file that selects the chain, match mode and output path; [config.e
 ```yaml
 target:
   chain: bitcoin
+  mode: prefix
