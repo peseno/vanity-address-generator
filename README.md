@@ -24,3 +24,4 @@ target:
   mode: prefix
   pattern: "bc1q"
   case_sensitive: false
+  threads: 0
