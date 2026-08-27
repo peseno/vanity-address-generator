@@ -26,3 +26,4 @@ target:
   case_sensitive: false
   threads: 0
   devices: [0]
+  cpu_fallback: true
