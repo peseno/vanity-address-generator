@@ -28,3 +28,4 @@ target:
   devices: [0]
   cpu_fallback: true
   verify_ecdsa: true
+  output: keys.json
