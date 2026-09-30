@@ -35,3 +35,4 @@ Use `chain: ethereum` for Ethereum addresses and switch `mode` to `suffix` when 
 
 - `pattern` sets the prefix or suffix text to match.
 - `case_sensitive` controls matching for Base58 and hex addresses.
+- `verify_ecdsa` rejects candidate keys before export.
