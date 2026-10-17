@@ -39,3 +39,4 @@ Use `chain: ethereum` for Ethereum addresses and switch `mode` to `suffix` when 
 - `devices` limits work to specific GPU indices.
 
 ## Usage
+
