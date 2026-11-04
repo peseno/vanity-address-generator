@@ -52,3 +52,4 @@ Run a search with `vanity-address generate --config config.yaml`. The vanity add
 Progress and throughput are printed for each active device, and completed matches are written only after verification succeeds.
 
 ## Output
+
