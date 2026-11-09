@@ -53,3 +53,4 @@ Progress and throughput are printed for each active device, and completed matche
 
 ## Output
 
+![vanity-address console log](docs/images/vanity-address-view1-2dce0e.jpg)
